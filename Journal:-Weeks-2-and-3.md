@@ -5,6 +5,7 @@
 ### Week 3  
   *Contacting relevant departments in Villanova for suggestions on features and potential assistance/co-operation.
 
+
 # Tina Gilmore
 ### Week 2
 *Created the initial mockups of the app and a prototype
