@@ -14,4 +14,10 @@
 *Began the UI development for working app
 *Researched existing open source "launcher" apps: This is needed so that the user can unlock the phone with their keyword, substitute hardcoded password to voice recognized keyword, does not work currently
 
-
+# Luelle Serrano
+###Week 2
+*Refined and finalized features to be added.
+*Discussed who would be responsible for the development of each feature.
+###Week 3
+*Considered several options for where to save photos/videos when using the camera feature. Continuing to finesse the ideas and weigh the pros/cons to each.
+*Decided we should send pictures/videos as a text message.
