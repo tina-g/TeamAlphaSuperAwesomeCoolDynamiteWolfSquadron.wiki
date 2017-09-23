@@ -2,7 +2,11 @@
 ### Week 4
   * Searching for similar projects to see similarities and what can be emulated to improve our own.
   * Designing potential application logo, application is tentatively going to be named Juvo. 
-  * Contacting relevant departments in Villanova for suggestions on features and potential assistance/co-operation 
+  * Contacting relevant departments in Villanova for suggestions on features and potential assistance/co-operation
+  * Office of Health Promotion directed us to contact Public Safety, as they were considering working on something 
+    similar. Reaching out to them may be helpful.
+  * Preparing pitch to present Juvo as the new revolution in countering vulnerability in an uncertain world.
+
 # Tina Gilmore
 ### Week 4
 * Began creating the presentation for first Sprint Review
